@@ -10,7 +10,11 @@ It can become hard for teams to make decisions on whether a new component should
 
 💡Developers and designers must be hand-in-hand
 
-💡Building a live Design System
+## Building a live Design System
+
+We can define different types of communication formats. A centralized approach leads to teams solely dedicated to maintaining a Design System; a less centralized approach leads to many individuals iterating the Design System together from their own teams. Either way, the design system should be updated constantly and be in sync with the latest changes.
+
+💡Form a focus group to bootstrap & iterate the design system
 
 ## Getting everyone on board
 
